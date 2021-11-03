@@ -1,1 +1,3 @@
-Welcome to the Quake-Campaign-level wiki!
+Hello, pages on the right will link you to Info about the level
+
+This is my first campaign Quake level made through trencbroom.
