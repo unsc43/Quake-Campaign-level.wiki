@@ -30,4 +30,5 @@
 
 ## Bubble Diagram
 
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/BubbleDiagram_quake.jpg)
 
