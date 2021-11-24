@@ -51,13 +51,13 @@ How far is a standard jump forward (should feel natural and easy) - N/A Currentl
 How far is a difficult jump forward (used sparingly or never) - N/A Currently
 
 
-How tall is your stair step height? The player should be able to run up it and it should look correct.
+Stair height is a comfortable 1 metric heigh so players can smoothly run across the staircase without getting stuck at all, It being x4 the player width also keeps a non frustrating path of walking.
 
 ![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Stairs%20Metrics.png)
 
-How steep of a walkable ramp do you want to use?
+The ramp isn't too steep being the players height, and at an angle as well as it separates into two sections to stop it from being way too steep for the player to climb.
 
-![]()
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Ramp%20Metrics.png)
 
 How tall are ceilings in a basic hallway / room?
 
