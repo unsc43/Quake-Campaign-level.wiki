@@ -23,6 +23,10 @@ Wide Doorway - The largest doorways, They are meant for area transitions and thu
 
 ![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Large%20Wide%20Door%20Metric.png)
 
+The standard Width and Height of Cover is half the players height but double the width, allowing short covers for the player to hide behind.
+Larger Covers will tend to be double the players height or more, while having around tripled a players width 
+
+
 
 
 
@@ -30,27 +34,46 @@ Wide Doorway - The largest doorways, They are meant for area transitions and thu
 
 How many Quake units for your narrowest path you want to use?
 
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Small%20paths%20Metric.png)
+
 How wide is the standard path?
 
-What is the height and width of standard cover?
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Standard%20Hallway%20Metrics.png)
 
-How tall is a standard jump up?
+Largest paths
 
-How far is a standard jump forward (should feel natural and easy)
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Large%20paths%20Metric.png)
 
-How far is a difficult jump forward (used sparingly or never)
+How tall is a standard jump up? - N/A currently
+
+How far is a standard jump forward (should feel natural and easy) - N/A Currently
+
+How far is a difficult jump forward (used sparingly or never) - N/A Currently
+
 
 How tall is your stair step height? The player should be able to run up it and it should look correct.
 
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Stairs%20Metrics.png)
+
 How steep of a walkable ramp do you want to use?
+
+![]()
 
 How tall are ceilings in a basic hallway / room?
 
+![]()
+
 How tall are ceilings in a confined hallway / small room?
+
+![]()
 
 How long is a short hallway / small room?
 
+![]()
+
 How long is a long hallway / big room?
+
+![]()
 
 ### Enemy Metrics
 
