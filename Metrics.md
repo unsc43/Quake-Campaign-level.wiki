@@ -59,21 +59,10 @@ The ramp isn't too steep being the players height, and at an angle as well as it
 
 ![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Ramp%20Metrics.png)
 
-How tall are ceilings in a basic hallway / room?
+Ceiling height is a general length of at most 24 Units - Sometimes being cut shorter and the lowest being about 12 units. One pathway being an exemption with a height of 10 units. All of them are enough for player jump height and movement not keeping players constrained to a small room.
 
-![]()
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Ceiling%20height%20metrics.png)
 
-How tall are ceilings in a confined hallway / small room?
-
-![]()
-
-How long is a short hallway / small room?
-
-![]()
-
-How long is a long hallway / big room?
-
-![]()
 
 ### Enemy Metrics
 
