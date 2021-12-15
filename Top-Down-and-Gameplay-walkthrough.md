@@ -4,7 +4,7 @@
 
 
 
-1. The Bridge:
+1. First zones - Initial Topdown design of the map.
 https://www.figma.com/file/IvKA1KsGtSS7moWZTX934G/The-bridge-2D-diagram?node-id=0%3A1
 
 The link will provide a better experience ( Press button to go to next version)
@@ -13,7 +13,7 @@ The link will provide a better experience ( Press button to go to next version)
 
 
 
-2. The Armory:
+2. Final zones - Initial Topdown design of the map.
 https://www.figma.com/file/8JKSKyluFdMgFjS7KwtkeQ/The-Armory?node-id=0%3A1
 
 ![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Screenshot%20(2).png)
