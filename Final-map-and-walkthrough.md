@@ -7,6 +7,10 @@ So, when the **Initial playtest** came around there were issues of map sizing an
 
 By the **Second playtest** that came around I found the larger map helped mobility and the larger map hallways got the players to move around a lot better. There were a few confused people still when it came to where to go even after adding red/green lighting on doors to explain where to go, as well as me finding issues with a lack of powerups and the map being a bit darker as well which I approached with the addition of both, as well as the confusion with the lighting be solved a bit more with a message being placed in cases where you can't visually see the change.
 
+Both helped and although the map was a bit long still, I did find a way to successfully get a small zone to go through along with creating a boss room which encapsulates the enemies fought and kind of is more of a fun room to battle in before the final climax of the map.
+
+The rise and fall of action I set up through specific areas, including elevated platforms, as well as backtracking to give a player some sense of rest within the map and not getting a player too overwhelmed as well.
+
 
 ## Screenshots of map
 
