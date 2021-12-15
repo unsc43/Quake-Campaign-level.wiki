@@ -1,8 +1,6 @@
 # Welcome!
 Hello, pages on the right will link you to Info about the level
 
-and below will show you the walkthrough videos.
-
 This is my first campaign Quake level made through trench broom, Enjoy
 
 
