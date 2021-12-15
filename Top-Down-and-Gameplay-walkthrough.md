@@ -18,4 +18,8 @@ https://www.figma.com/file/8JKSKyluFdMgFjS7KwtkeQ/The-Armory?node-id=0%3A1
 
 ![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Screenshot%20(2).png)
 
+3. Final look In engine Topdown design of the map
+
+![](https://github.com/unsc43/Quake-Campaign-level/blob/main/Screenshot%20(57).png)
+
 
