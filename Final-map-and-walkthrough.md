@@ -3,7 +3,9 @@
 The process of making this map was a difficult one, to creating the initial intended design then the actual building upon the design that I wanted to start with. The map in itself was very ambitious in size of the map as well, and I had to re-vamp its sizing all the while I tried to keep the idea of it.
 Initially my biggest issue was getting the theme to show even through the Grey boxing point I felt I wanted to let the theme show through even then, so spent a bit of time on the doors and other level pieces to give that ascetic when I finally texture it. 
 
-So, when the** initial playtest** came around there were issues of map sizing and getting stuck on objects as well as getting lost in a lot of places, which led me to thinking about how I can show the player where to go without having them too confused on where they are going. 
+So, when the **Initial playtest** came around there were issues of map sizing and getting stuck on objects as well as getting lost in a lot of places, which led me to thinking about how I can show the player where to go without having them too confused on where they are going. Through increasing areas of the map so it is more open in a lot of areas, so people feel less confined to a single section of the map. Lighting and textures I feel would have been highly helpful into adding where to go.
+
+By the **Second playtest** that came around I found the larger map helped mobility and the larger map hallways got the players to move around a lot better. There were a few confused people still when it came to where to go even after adding red/green lighting on doors to explain where to go, as well as me finding issues with a lack of powerups and the map being a bit darker as well which I approached with the addition of both, as well as the confusion with the lighting be solved a bit more with a message being placed in cases where you can't visually see the change.
 
 
 ## Screenshots of map
