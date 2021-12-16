@@ -11,6 +11,8 @@ Both helped and although the map was a bit long still, I did find a way to succe
 
 The rise and fall of action I set up through specific areas, including elevated platforms, as well as backtracking to give a player some sense of rest within the map and not getting a player too overwhelmed as well.
 
+The latest release of the map can be found in the releases section of my github!
+
 
 ## Screenshots of map
 
