@@ -9,7 +9,9 @@ By the **Second playtest** that came around I found the larger map helped mobili
 
 Both helped and although the map was a bit long still, I did find a way to successfully get a small zone to go through along with creating a boss room which encapsulates the enemies fought and kind of is more of a fun room to battle in before the final climax of the map.
 
-The rise and fall of action I set up through specific areas, including elevated platforms, as well as backtracking to give a player some sense of rest within the map and not getting a player too overwhelmed as well.
+The rise and fall of action I set up through specific areas, including elevated platforms, as well as backtracking to give a player some sense of rest within the map and not getting a player too overwhelmed as well. Towards the end of the development process, I also ended up dealing with a bug when creating the final two sections of the map. With that bug I ended up having to use GitHub to go to a previous version of the game and ended up carefully testing each step as I re-did all of my steps and in some cases improved it further.
+
+In the end I got my map finished at a non-broken state and was satisfied with how it turned out.
 
 The latest release of the map can be found in the releases section of my github!
 
